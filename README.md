@@ -15,7 +15,6 @@ Senior C# developer in Berlin. I build backend services in **ASP.NET Core** and 
 
 | Project | What it is | Stack |
 |---|---|---|
-| [analytics-ingest](https://github.com/ostropas/analytics-ingest) | Ingestion API for game analytics and Adjust callbacks. Requests never wait for the database: events are buffered in memory and bulk-inserted into ClickHouse by a background service, with backpressure, retries and graceful shutdown. | ASP.NET Core, ClickHouse, Polly, xUnit, Docker |
 | [seller-data-pipeline](https://github.com/ostropas/seller-data-pipeline) | ETL that ran in production in 2023–2024: collects 13 datasets (orders, sales, stock, finance, ads) from three third-party REST APIs into PostgreSQL, with paging, retries and multi-tenant credentials. | .NET 10, EF Core, PostgreSQL |
 
 #### Games I've worked on
