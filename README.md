@@ -6,7 +6,7 @@ Senior C# developer in Berlin. I build backend services in **ASP.NET Core** and 
 
 #### What I work on
 
-- **.NET backend:** ASP.NET Core (Minimal APIs, middleware, background services), EF Core, PostgreSQL, ClickHouse, Docker, CI/CD
+- **.NET backend:** ASP.NET Core (Minimal APIs, middleware, background services), EF Core, PostgreSQL, ClickHouse, Kafka, Docker, CI/CD
 - **Performance:** profiling, memory and GC optimization, buffering and batching. I cut frame time by 50% in a live game.
 - **Backend in live products:** a Java REST game server, a Node.js WebSocket co-op server, and Firebase Cloud Functions in TypeScript
 - **Unity:** 8 years of iOS and Android development, from prototypes to live-ops
