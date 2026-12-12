@@ -15,6 +15,7 @@ Senior C# developer in Berlin. I build backend services in **ASP.NET Core** and 
 
 | Project | What it is | Stack |
 |---|---|---|
+| [hookgate](https://github.com/ostropas/hookgate) | Webhook ingestion gateway, in progress. Verifies HMAC signatures over the raw body, deduplicates, and stores each webhook with an outbox row in one PostgreSQL transaction before answering; publishes to Kafka and delivers to subscribers with signed requests, retries and dead letters. Tested against real PostgreSQL and Kafka; ships with a Docker Compose deploy behind Caddy that rolls back automatically. | .NET 10, ASP.NET Core, PostgreSQL, Kafka, Docker |
 | [seller-data-pipeline](https://github.com/ostropas/seller-data-pipeline) | ETL that ran in production in 2023–2024: collects 13 datasets (orders, sales, stock, finance, ads) from three third-party REST APIs into PostgreSQL, with paging, retries and multi-tenant credentials. | .NET 10, EF Core, PostgreSQL |
 
 #### Games I've worked on
